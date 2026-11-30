@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a3c27f32543435b46f6f784f6aee6e9a",
+    "content-hash": "48163bc57e433e0c8214a43fc0edaaf2",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -1792,16 +1792,16 @@
         },
         {
             "name": "flarum-lang/german",
-            "version": "2.0.36",
+            "version": "2.0.37",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum-lang/german.git",
-                "reference": "47ec5265f9afc27cf2230394926eba9d2d4560b1"
+                "reference": "085de191ed50a706d3622e4596cd61e783ea516e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum-lang/german/zipball/47ec5265f9afc27cf2230394926eba9d2d4560b1",
-                "reference": "47ec5265f9afc27cf2230394926eba9d2d4560b1",
+                "url": "https://api.github.com/repos/flarum-lang/german/zipball/085de191ed50a706d3622e4596cd61e783ea516e",
+                "reference": "085de191ed50a706d3622e4596cd61e783ea516e",
                 "shasum": ""
             },
             "require": {
@@ -1851,8 +1851,8 @@
                 "issues": "https://github.com/flarum-lang/german/issues",
                 "source": "https://github.com/flarum-lang/german"
             },
-            "time": "2026-11-28T06:28:27+00:00",
-            "published-time": "2026-11-28T06:29:43+00:00"
+            "time": "2026-11-30T06:20:55+00:00",
+            "published-time": "2026-11-30T06:21:33+00:00"
         },
         {
             "name": "flarum-lang/utils",
