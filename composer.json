@@ -60,7 +60,7 @@
     },
     "require-dev": {
         "malukenho/mcbumpface": "^1.2.0",
-        "phpstan/extension-installer": "^1.4.3",
+        "phpstan/extension-installer": "^1.4.4",
         "phpstan/phpstan": "^2.3.7",
         "phpstan/phpstan-deprecation-rules": "^2.0.6",
         "phpunit/phpunit": "^13.4.8",
