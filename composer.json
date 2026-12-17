@@ -25,7 +25,7 @@
         "flarum/core": "^2.0.2",
         "flarum/emoji": "^2.0.1",
         "flarum/flags": "^2.0.1",
-        "flarum/gdpr": "^2.0.1",
+        "flarum/gdpr": "^2.0.2",
         "flarum/lang-english": "^2.0.0",
         "flarum/likes": "^2.0.2",
         "flarum/lock": "^2.0.1",
@@ -40,7 +40,7 @@
         "fof/anti-spam": "^2.0.4",
         "fof/formatting": "^2.0.0",
         "fof/merge-discussions": "^2.0.1",
-        "fof/sitemap": "^3.1.0",
+        "fof/sitemap": "^3.2.0",
         "fof/split": "^2.0.1",
         "fof/upload": "^2.1.2",
         "twemoji/flarum-assets": "^17.0.3"

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b88e5c10164d10ec8e3f445f38731141",
+    "content-hash": "2f2bee83f2fa8653cc7dcc827d0236f8",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -2440,16 +2440,16 @@
         },
         {
             "name": "flarum/gdpr",
-            "version": "v2.0.1",
+            "version": "v2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/gdpr.git",
-                "reference": "a3476f327ddc15ee9310cb04019d0e5fbda2ef51"
+                "reference": "9cf140eb30cd9afac24deb4374a063cfa145d831"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/gdpr/zipball/a3476f327ddc15ee9310cb04019d0e5fbda2ef51",
-                "reference": "a3476f327ddc15ee9310cb04019d0e5fbda2ef51",
+                "url": "https://api.github.com/repos/flarum/gdpr/zipball/9cf140eb30cd9afac24deb4374a063cfa145d831",
+                "reference": "9cf140eb30cd9afac24deb4374a063cfa145d831",
                 "shasum": ""
             },
             "require": {
@@ -2524,8 +2524,8 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-13T19:22:20+00:00",
-            "published-time": "2026-10-14T09:41:58+00:00"
+            "time": "2026-12-17T13:56:13+00:00",
+            "published-time": "2026-12-17T14:07:13+00:00"
         },
         {
             "name": "flarum/json-api-server",
@@ -3822,16 +3822,16 @@
         },
         {
             "name": "fof/sitemap",
-            "version": "3.1.0",
+            "version": "3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/FriendsOfFlarum/sitemap.git",
-                "reference": "b92755aaf862b876c604af6565eb938c6b2c00e2"
+                "reference": "7049ec4d782f17902c0feca9ab6d483bdb364b7b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FriendsOfFlarum/sitemap/zipball/b92755aaf862b876c604af6565eb938c6b2c00e2",
-                "reference": "b92755aaf862b876c604af6565eb938c6b2c00e2",
+                "url": "https://api.github.com/repos/FriendsOfFlarum/sitemap/zipball/7049ec4d782f17902c0feca9ab6d483bdb364b7b",
+                "reference": "7049ec4d782f17902c0feca9ab6d483bdb364b7b",
                 "shasum": ""
             },
             "require": {
@@ -3920,8 +3920,8 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-11-06T09:04:05+00:00",
-            "published-time": "2026-11-06T09:05:48+00:00"
+            "time": "2026-12-17T12:32:14+00:00",
+            "published-time": "2026-12-17T12:41:36+00:00"
         },
         {
             "name": "fof/split",
@@ -6497,16 +6497,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.13",
+            "version": "2.10.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99"
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3c3d4c57b257654f0d582cc06585717b8bd1dd99",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
                 "shasum": ""
             },
             "require": {
@@ -6596,8 +6596,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T03:04:03+00:00",
-            "published-time": "2026-12-16T03:08:07+00:00"
+            "time": "2026-12-17T13:36:52+00:00",
+            "published-time": "2026-12-17T13:42:52+00:00"
         },
         {
             "name": "league/config",
@@ -11878,16 +11878,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.6.3",
+            "version": "14.6.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf"
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
                 "shasum": ""
             },
             "require": {
@@ -11905,7 +11905,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.2"
+                "phpunit/phpunit": "^13.5.4"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -11943,7 +11943,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.3"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.4"
             },
             "funding": [
                 {
@@ -11959,8 +11959,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:50:00+00:00",
-            "published-time": "2026-12-16T08:50:46+00:00"
+            "time": "2026-12-17T15:01:45+00:00",
+            "published-time": "2026-12-17T15:02:40+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
