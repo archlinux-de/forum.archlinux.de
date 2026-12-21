@@ -11,7 +11,13 @@ class NoCacheHeader implements MiddlewareInterface
 {
     public function process(ServerRequestInterface $request, RequestHandlerInterface $handler): ResponseInterface
     {
-        // Prevent Firefox bfcache from serving stale pages with expired CSRF tokens
-        return $handler->handle($request)->withAddedHeader('Cache-Control', 'no-store');
+        $response = $handler->handle($request);
+        $mediaType = trim(explode(';', $response->getHeaderLine('Content-Type'), 2)[0]);
+        if (strcasecmp($mediaType, 'text/html') !== 0) {
+            return $response;
+        }
+
+        // Keep Firefox from restoring pages with stale CSRF tokens.
+        return $response->withAddedHeader('Cache-Control', 'no-store');
     }
 }
