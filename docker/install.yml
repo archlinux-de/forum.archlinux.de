@@ -9,7 +9,7 @@ databaseConfiguration:
   password:
 adminUser:
   username: admin
-  password: admin
+  password: admin-local
   email: admin@example.com
 settings:
   default_locale: de
