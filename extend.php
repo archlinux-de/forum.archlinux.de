@@ -16,7 +16,6 @@ use App\Middleware\ContentSecurityPolicy;
 use App\Middleware\NoCacheHeader;
 use App\ServiceProvider\ErrorLogProvider;
 use App\ServiceProvider\LocalEmojiProvider;
-use App\ServiceProvider\SessionServiceProvider;
 use Flarum\Extend;
 use Flarum\Gdpr\Console\DailySchedule;
 use Illuminate\Console\Scheduling\Event;
@@ -45,7 +44,6 @@ return [
         }),
     (new Extend\ServiceProvider())->register(ErrorLogProvider::class),
     (new Extend\ServiceProvider())->register(LocalEmojiProvider::class),
-    (new Extend\ServiceProvider())->register(SessionServiceProvider::class),
     (new Extend\Middleware('forum'))->add(ContentSecurityPolicy::class),
     (new Extend\Middleware('forum'))->add(NoCacheHeader::class),
     (new Extend\Formatter())
