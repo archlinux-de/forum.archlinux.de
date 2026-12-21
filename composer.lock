@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b84031fbd85af251b0ed8ba9832463eb",
+    "content-hash": "193122da5ff0028b405bc90cd47adfcd",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -68,16 +68,16 @@
         },
         {
             "name": "archlinux-de/flarum-click-image",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/archlinux-de/flarum-click-image.git",
-                "reference": "d813f835ffd0dcf5c9164a378307d5898c99171c"
+                "reference": "b58a2abf1f1b987920ae2aaf7718d6105e3d71da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/archlinux-de/flarum-click-image/zipball/d813f835ffd0dcf5c9164a378307d5898c99171c",
-                "reference": "d813f835ffd0dcf5c9164a378307d5898c99171c",
+                "url": "https://api.github.com/repos/archlinux-de/flarum-click-image/zipball/b58a2abf1f1b987920ae2aaf7718d6105e3d71da",
+                "reference": "b58a2abf1f1b987920ae2aaf7718d6105e3d71da",
                 "shasum": ""
             },
             "require": {
@@ -123,10 +123,10 @@
             "description": "Load images on click",
             "support": {
                 "issues": "https://github.com/archlinux-de/flarum-click-image/issues",
-                "source": "https://github.com/archlinux-de/flarum-click-image/tree/2.0.0"
+                "source": "https://github.com/archlinux-de/flarum-click-image/tree/2.0.1"
             },
-            "time": "2026-11-17T17:13:07+00:00",
-            "published-time": "2026-11-17T17:20:23+00:00"
+            "time": "2026-12-21T09:45:06+00:00",
+            "published-time": "2026-12-21T09:47:14+00:00"
         },
         {
             "name": "archlinux-de/flarum-discussion-feed",
@@ -249,16 +249,16 @@
         },
         {
             "name": "archlinux-de/flarum-redirect-ll",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/archlinux-de/flarum-redirect-ll.git",
-                "reference": "e5fe6fef7143c1ad70f5a5a1d9f4975ad5f7ce81"
+                "reference": "6fa986315d1c399767adf6a60738416abd9e5398"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/archlinux-de/flarum-redirect-ll/zipball/e5fe6fef7143c1ad70f5a5a1d9f4975ad5f7ce81",
-                "reference": "e5fe6fef7143c1ad70f5a5a1d9f4975ad5f7ce81",
+                "url": "https://api.github.com/repos/archlinux-de/flarum-redirect-ll/zipball/6fa986315d1c399767adf6a60738416abd9e5398",
+                "reference": "6fa986315d1c399767adf6a60738416abd9e5398",
                 "shasum": ""
             },
             "require": {
@@ -298,31 +298,30 @@
             "description": "Redirect legacy LL URLs to Flarum",
             "support": {
                 "issues": "https://github.com/archlinux-de/flarum-redirect-ll/issues",
-                "source": "https://github.com/archlinux-de/flarum-redirect-ll/tree/2.0.0"
+                "source": "https://github.com/archlinux-de/flarum-redirect-ll/tree/2.0.1"
             },
-            "time": "2026-11-17T17:52:55+00:00",
-            "published-time": "2026-11-17T17:56:39+00:00"
+            "time": "2026-12-21T09:37:21+00:00",
+            "published-time": "2026-12-21T09:46:32+00:00"
         },
         {
             "name": "archlinux-de/flarum-theme-archlinux",
-            "version": "2.0.0",
+            "version": "2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/archlinux-de/flarum-theme-archlinux.git",
-                "reference": "e5d674bfccb67cb04b23831beb3cb2e703a78d95"
+                "reference": "b1f46d2476247c7bc307ab8741a98b3e3d377228"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/archlinux-de/flarum-theme-archlinux/zipball/e5d674bfccb67cb04b23831beb3cb2e703a78d95",
-                "reference": "e5d674bfccb67cb04b23831beb3cb2e703a78d95",
+                "url": "https://api.github.com/repos/archlinux-de/flarum-theme-archlinux/zipball/b1f46d2476247c7bc307ab8741a98b3e3d377228",
+                "reference": "b1f46d2476247c7bc307ab8741a98b3e3d377228",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.0.0",
+                "flarum/core": "^2.1.0",
                 "php": "^8.3"
             },
             "require-dev": {
-                "flarum/testing": "*",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.0",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
@@ -370,10 +369,10 @@
             "description": "Arch Linux Theme for Flarum",
             "support": {
                 "issues": "https://github.com/archlinux-de/flarum-theme-archlinux/issues",
-                "source": "https://github.com/archlinux-de/flarum-theme-archlinux/tree/2.0.0"
+                "source": "https://github.com/archlinux-de/flarum-theme-archlinux/tree/2.1.0"
             },
-            "time": "2026-11-17T18:01:16+00:00",
-            "published-time": "2026-11-17T18:03:34+00:00"
+            "time": "2026-12-21T09:51:53+00:00",
+            "published-time": "2026-12-21T09:53:48+00:00"
         },
         {
             "name": "asispts/http-accept",
