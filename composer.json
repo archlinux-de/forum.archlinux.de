@@ -18,7 +18,7 @@
         "archlinux-de/flarum-discussion-feed": "^2.0.0",
         "archlinux-de/flarum-redirect-fluxbb": "^2.0.0",
         "archlinux-de/flarum-redirect-ll": "^2.0.1",
-        "archlinux-de/flarum-theme-archlinux": "^2.1.0",
+        "archlinux-de/flarum-theme-archlinux": "^2.2.0",
         "flarum-lang/german": "^2.0.41",
         "flarum/approval": "^2.1.0",
         "flarum/bbcode": "^2.1.0",

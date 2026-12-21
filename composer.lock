@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "193122da5ff0028b405bc90cd47adfcd",
+    "content-hash": "dd804685a8f0da3b2cca9a6869466946",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -305,29 +305,30 @@
         },
         {
             "name": "archlinux-de/flarum-theme-archlinux",
-            "version": "2.1.0",
+            "version": "2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/archlinux-de/flarum-theme-archlinux.git",
-                "reference": "b1f46d2476247c7bc307ab8741a98b3e3d377228"
+                "reference": "2cfdb449d79cd019ce3edd95442a34483bd98f07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/archlinux-de/flarum-theme-archlinux/zipball/b1f46d2476247c7bc307ab8741a98b3e3d377228",
-                "reference": "b1f46d2476247c7bc307ab8741a98b3e3d377228",
+                "url": "https://api.github.com/repos/archlinux-de/flarum-theme-archlinux/zipball/2cfdb449d79cd019ce3edd95442a34483bd98f07",
+                "reference": "2cfdb449d79cd019ce3edd95442a34483bd98f07",
                 "shasum": ""
             },
             "require": {
                 "flarum/core": "^2.1.0",
-                "php": "^8.3"
+                "php": "^8.5"
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.0",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
-                "phpstan/phpstan-phpunit": "^2.0.5",
-                "phpunit/phpunit": "^12.5",
-                "squizlabs/php_codesniffer": "^4.0"
+                "phpstan/phpstan-phpunit": "^2.1",
+                "phpunit/phpunit": "^13.5",
+                "squizlabs/php_codesniffer": "^4.0",
+                "wikimedia/less.php": "^5.5.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -338,6 +339,7 @@
                         "admin": false,
                         "forum": true,
                         "gitConf": true,
+                        "phpstan": true,
                         "styleci": true,
                         "jsCommon": false,
                         "prettier": true,
@@ -345,7 +347,8 @@
                         "bundlewatch": false,
                         "editorConfig": true,
                         "githubActions": true,
-                        "backendTesting": true
+                        "backendTesting": true,
+                        "frontendTesting": false
                     }
                 },
                 "flarum-extension": {
@@ -369,10 +372,10 @@
             "description": "Arch Linux Theme for Flarum",
             "support": {
                 "issues": "https://github.com/archlinux-de/flarum-theme-archlinux/issues",
-                "source": "https://github.com/archlinux-de/flarum-theme-archlinux/tree/2.1.0"
+                "source": "https://github.com/archlinux-de/flarum-theme-archlinux/tree/2.2.0"
             },
-            "time": "2026-12-21T09:51:53+00:00",
-            "published-time": "2026-12-21T09:53:48+00:00"
+            "time": "2026-12-21T11:09:57+00:00",
+            "published-time": "2026-12-21T11:16:14+00:00"
         },
         {
             "name": "asispts/http-accept",
