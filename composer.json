@@ -19,7 +19,7 @@
         "archlinux-de/flarum-redirect-fluxbb": "^2.0.0",
         "archlinux-de/flarum-redirect-ll": "^2.0.1",
         "archlinux-de/flarum-theme-archlinux": "^2.2.0",
-        "flarum-lang/german": "^2.0.41",
+        "flarum-lang/german": "^2.0.42",
         "flarum/approval": "^2.1.0",
         "flarum/bbcode": "^2.1.0",
         "flarum/core": "^2.1.0",
@@ -61,7 +61,7 @@
     "require-dev": {
         "malukenho/mcbumpface": "^1.2.0",
         "phpstan/extension-installer": "^1.4.4",
-        "phpstan/phpstan": "^2.4.0",
+        "phpstan/phpstan": "^2.4.1",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
         "phpunit/phpunit": "^13.5.4",
         "squizlabs/php_codesniffer": "^4.0.4"
