@@ -19,7 +19,7 @@
         "archlinux-de/flarum-redirect-fluxbb": "^2.0.0",
         "archlinux-de/flarum-redirect-ll": "^2.0.1",
         "archlinux-de/flarum-theme-archlinux": "^2.2.0",
-        "flarum-lang/german": "^2.0.42",
+        "flarum-lang/german": "^2.0.43",
         "flarum/approval": "^2.1.0",
         "flarum/bbcode": "^2.1.0",
         "flarum/core": "^2.1.0",
@@ -37,7 +37,7 @@
         "flarum/subscriptions": "^2.1.0",
         "flarum/suspend": "^2.1.0",
         "flarum/tags": "^2.1.0",
-        "fof/anti-spam": "^2.0.13",
+        "fof/anti-spam": "^2.0.14",
         "fof/formatting": "^2.0.0",
         "fof/merge-discussions": "^2.0.1",
         "fof/sitemap": "^3.3.0",
@@ -63,7 +63,7 @@
         "phpstan/extension-installer": "^1.4.4",
         "phpstan/phpstan": "^2.4.1",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
-        "phpunit/phpunit": "^13.5.4",
+        "phpunit/phpunit": "^13.5.5",
         "squizlabs/php_codesniffer": "^4.0.4"
     },
     "replace": {
