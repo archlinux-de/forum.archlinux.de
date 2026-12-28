@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2f93120c154334a137920ac89fed8ba0",
+    "content-hash": "1eca43e7bdf34e701468d1dc6c127fce",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -1794,16 +1794,16 @@
         },
         {
             "name": "flarum-lang/german",
-            "version": "2.0.43",
+            "version": "2.0.44",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum-lang/german.git",
-                "reference": "14a14c0612b8404cfe63832ed3389740ccba9f06"
+                "reference": "fb9eab5ab0f639500ab36c81ee1399fd3dfea11a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum-lang/german/zipball/14a14c0612b8404cfe63832ed3389740ccba9f06",
-                "reference": "14a14c0612b8404cfe63832ed3389740ccba9f06",
+                "url": "https://api.github.com/repos/flarum-lang/german/zipball/fb9eab5ab0f639500ab36c81ee1399fd3dfea11a",
+                "reference": "fb9eab5ab0f639500ab36c81ee1399fd3dfea11a",
                 "shasum": ""
             },
             "require": {
@@ -1853,8 +1853,8 @@
                 "issues": "https://github.com/flarum-lang/german/issues",
                 "source": "https://github.com/flarum-lang/german"
             },
-            "time": "2026-12-23T07:50:49+00:00",
-            "published-time": "2026-12-23T07:50:58+00:00"
+            "time": "2026-12-27T19:27:40+00:00",
+            "published-time": "2026-12-27T19:28:27+00:00"
         },
         {
             "name": "flarum-lang/utils",
@@ -7545,16 +7545,16 @@
         },
         {
             "name": "nelexa/zip",
-            "version": "4.1.1",
+            "version": "4.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Ne-Lexa/php-zip.git",
-                "reference": "b5154eaca687522e577db4dcbfab918b4d5e58fe"
+                "reference": "f261542b744ff043d88f829ed1ca33d17da13a18"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Ne-Lexa/php-zip/zipball/b5154eaca687522e577db4dcbfab918b4d5e58fe",
-                "reference": "b5154eaca687522e577db4dcbfab918b4d5e58fe",
+                "url": "https://api.github.com/repos/Ne-Lexa/php-zip/zipball/f261542b744ff043d88f829ed1ca33d17da13a18",
+                "reference": "f261542b744ff043d88f829ed1ca33d17da13a18",
                 "shasum": ""
             },
             "require": {
@@ -7612,10 +7612,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Ne-Lexa/php-zip/issues",
-                "source": "https://github.com/Ne-Lexa/php-zip/tree/4.1.1"
+                "source": "https://github.com/Ne-Lexa/php-zip/tree/4.2.0"
             },
-            "time": "2026-12-25T06:04:16+00:00",
-            "published-time": "2026-12-25T06:32:34+00:00"
+            "time": "2026-12-27T22:39:15+00:00",
+            "published-time": "2026-12-27T22:39:32+00:00"
         },
         {
             "name": "nesbot/carbon",
@@ -11838,16 +11838,16 @@
         },
         {
             "name": "voku/portable-ascii",
-            "version": "2.1.1",
+            "version": "2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/voku/portable-ascii.git",
-                "reference": "8e1051fe39379367aecf014f41744ce7539a856f"
+                "reference": "50c513ec5ab7a47b81b6fce04a61eba791f37f55"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/8e1051fe39379367aecf014f41744ce7539a856f",
-                "reference": "8e1051fe39379367aecf014f41744ce7539a856f",
+                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/50c513ec5ab7a47b81b6fce04a61eba791f37f55",
+                "reference": "50c513ec5ab7a47b81b6fce04a61eba791f37f55",
                 "shasum": ""
             },
             "require": {
@@ -11884,7 +11884,7 @@
             ],
             "support": {
                 "issues": "https://github.com/voku/portable-ascii/issues",
-                "source": "https://github.com/voku/portable-ascii/tree/2.1.1"
+                "source": "https://github.com/voku/portable-ascii/tree/2.1.2"
             },
             "funding": [
                 {
@@ -11908,8 +11908,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-26T05:33:54+00:00",
-            "published-time": "2026-04-26T05:43:38+00:00"
+            "time": "2026-12-27T14:30:30+00:00",
+            "published-time": "2026-12-27T15:45:28+00:00"
         },
         {
             "name": "wikimedia/less.php",
