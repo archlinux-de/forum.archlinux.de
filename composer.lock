@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "108f34c2a69770c47a705fa8fece9e8f",
+    "content-hash": "f7067104ac98e0eb90dfde122ec91876",
     "packages": [
         {
             "name": "archlinux-de/flarum-anti-spam",
@@ -1906,21 +1906,21 @@
         },
         {
             "name": "flarum/approval",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/approval.git",
-                "reference": "dc8f96486110d5f681d0d8e365695175567e1d76"
+                "reference": "a4f5b4d970dde9879f9a49c85c01b0a7f921e03a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/approval/zipball/dc8f96486110d5f681d0d8e365695175567e1d76",
-                "reference": "dc8f96486110d5f681d0d8e365695175567e1d76",
+                "url": "https://api.github.com/repos/flarum/approval/zipball/a4f5b4d970dde9879f9a49c85c01b0a7f921e03a",
+                "reference": "a4f5b4d970dde9879f9a49c85c01b0a7f921e03a",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1",
-                "flarum/flags": "^2.1.1"
+                "flarum/core": "^2.1.2",
+                "flarum/flags": "^2.1.2"
             },
             "conflict": {
                 "flarum/tags": "<2.1.0-beta.5"
@@ -1928,7 +1928,7 @@
             "require-dev": {
                 "flarum/audit": "*",
                 "flarum/tags": "*",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -1990,25 +1990,25 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:13+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:23:59+00:00"
         },
         {
             "name": "flarum/bbcode",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/bbcode.git",
-                "reference": "0b12ff4544f2d8e48b1e6c63ac90a5ed2c630db7"
+                "reference": "24d10a0939883977ba5617ad9b2f3a33fc933eeb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/bbcode/zipball/0b12ff4544f2d8e48b1e6c63ac90a5ed2c630db7",
-                "reference": "0b12ff4544f2d8e48b1e6c63ac90a5ed2c630db7",
+                "url": "https://api.github.com/repos/flarum/bbcode/zipball/24d10a0939883977ba5617ad9b2f3a33fc933eeb",
+                "reference": "24d10a0939883977ba5617ad9b2f3a33fc933eeb",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2068,21 +2068,21 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:16+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:02+00:00"
         },
         {
             "name": "flarum/core",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/flarum-core.git",
-                "reference": "d4a09a8eabbb7965cbee8b8312c3ffbe6e0a85f5"
+                "reference": "c2868ce40478381e1bc088531c15df16d91804ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/flarum-core/zipball/d4a09a8eabbb7965cbee8b8312c3ffbe6e0a85f5",
-                "reference": "d4a09a8eabbb7965cbee8b8312c3ffbe6e0a85f5",
+                "url": "https://api.github.com/repos/flarum/flarum-core/zipball/c2868ce40478381e1bc088531c15df16d91804ab",
+                "reference": "c2868ce40478381e1bc088531c15df16d91804ab",
                 "shasum": ""
             },
             "require": {
@@ -2096,22 +2096,22 @@
                 "flarum/font-awesome": "^7.0",
                 "flarum/json-api-server": "^0.1.5",
                 "guzzlehttp/guzzle": "^7.19.1",
-                "illuminate/bus": "^13.0",
-                "illuminate/cache": "^13.0",
-                "illuminate/config": "^13.0",
-                "illuminate/console": "^13.0",
-                "illuminate/container": "^13.0",
-                "illuminate/contracts": "^13.0",
-                "illuminate/database": "^13.0",
-                "illuminate/events": "^13.0",
-                "illuminate/filesystem": "^13.0",
-                "illuminate/hashing": "^13.0",
-                "illuminate/mail": "^13.10",
-                "illuminate/queue": "^13.11",
-                "illuminate/session": "^13.0",
-                "illuminate/support": "^13.0",
-                "illuminate/validation": "^13.0",
-                "illuminate/view": "^13.0",
+                "illuminate/bus": "^13.49",
+                "illuminate/cache": "^13.49",
+                "illuminate/config": "^13.49",
+                "illuminate/console": "^13.49",
+                "illuminate/container": "^13.49",
+                "illuminate/contracts": "^13.49",
+                "illuminate/database": "^13.49",
+                "illuminate/events": "^13.49",
+                "illuminate/filesystem": "^13.49",
+                "illuminate/hashing": "^13.49",
+                "illuminate/mail": "^13.49",
+                "illuminate/queue": "^13.49",
+                "illuminate/session": "^13.49",
+                "illuminate/support": "^13.49",
+                "illuminate/validation": "^13.49",
+                "illuminate/view": "^13.49",
                 "intervention/image": "^3.11",
                 "jenssegers/agent": "^2.6.4",
                 "laminas/laminas-diactoros": "^3.10.1",
@@ -2125,7 +2125,7 @@
                 "middlewares/base-path-router": "^2.0.1",
                 "middlewares/request-handler": "^2.0.2",
                 "monolog/monolog": "^3.0",
-                "nesbot/carbon": "^3.15.2",
+                "nesbot/carbon": "^3.17",
                 "nikic/fast-route": "^1.3",
                 "php": "^8.3",
                 "psr/http-message": "^1.1",
@@ -2147,14 +2147,15 @@
                 "symfony/translation-contracts": "^2.5.3 || ^3.3",
                 "symfony/webhook": "^7.4.27",
                 "symfony/yaml": "^7.4.23",
+                "vlucas/phpdotenv": "^5.6.1",
                 "wikimedia/less.php": "^5.4"
             },
             "conflict": {
-                "flarum/tags": "<2.1.0-beta.5",
+                "flarum/tags": "<2.1.2",
                 "fof/pwa": "<2.1.0"
             },
             "require-dev": {
-                "flarum/testing": "^2.1.1",
+                "flarum/testing": "^2.1.2",
                 "symfony/var-dumper": "^7.4"
             },
             "type": "library",
@@ -2230,25 +2231,25 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:46:49+00:00"
+            "time": "2026-12-30T12:44:59+00:00",
+            "published-time": "2026-12-30T13:26:03+00:00"
         },
         {
             "name": "flarum/emoji",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/emoji.git",
-                "reference": "9f522f6f89aa2285b3c66aa9d699a202dd45e443"
+                "reference": "b7b6e60906b3e76124d7d09eed1584a5b6c45130"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/emoji/zipball/9f522f6f89aa2285b3c66aa9d699a202dd45e443",
-                "reference": "9f522f6f89aa2285b3c66aa9d699a202dd45e443",
+                "url": "https://api.github.com/repos/flarum/emoji/zipball/b7b6e60906b3e76124d7d09eed1584a5b6c45130",
+                "reference": "b7b6e60906b3e76124d7d09eed1584a5b6c45130",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2302,31 +2303,31 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-27T15:08:07+00:00",
-            "published-time": "2026-12-28T10:44:20+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:06+00:00"
         },
         {
             "name": "flarum/flags",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/flags.git",
-                "reference": "b10ac4cdb0301c3b4a0d98ce8e5bc4a9463e00c0"
+                "reference": "0f2e69d3f0f64e7aeda48e6d6c25706ec6ac713b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/flags/zipball/b10ac4cdb0301c3b4a0d98ce8e5bc4a9463e00c0",
-                "reference": "b10ac4cdb0301c3b4a0d98ce8e5bc4a9463e00c0",
+                "url": "https://api.github.com/repos/flarum/flags/zipball/0f2e69d3f0f64e7aeda48e6d6c25706ec6ac713b",
+                "reference": "0f2e69d3f0f64e7aeda48e6d6c25706ec6ac713b",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/audit": "*",
                 "flarum/core": "*@dev",
                 "flarum/tags": "*@dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2390,8 +2391,8 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:21+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:07+00:00"
         },
         {
             "name": "flarum/font-awesome",
@@ -2447,20 +2448,20 @@
         },
         {
             "name": "flarum/gdpr",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/gdpr.git",
-                "reference": "3db6a1d11c50b5b90ad5b37ef089cbc4ac9d4eb7"
+                "reference": "f8177d67a9cc856e306cf5c985171e1836ae764b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/gdpr/zipball/3db6a1d11c50b5b90ad5b37ef089cbc4ac9d4eb7",
-                "reference": "3db6a1d11c50b5b90ad5b37ef089cbc4ac9d4eb7",
+                "url": "https://api.github.com/repos/flarum/gdpr/zipball/f8177d67a9cc856e306cf5c985171e1836ae764b",
+                "reference": "f8177d67a9cc856e306cf5c985171e1836ae764b",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1",
+                "flarum/core": "^2.1.2",
                 "nelexa/zip": "^4.0.2"
             },
             "replace": {
@@ -2468,9 +2469,9 @@
             },
             "require-dev": {
                 "flarum/audit": "*",
-                "flarum/phpstan": "^2.1.1",
+                "flarum/phpstan": "^2.1.2",
                 "flarum/tags": "*",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2531,8 +2532,8 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:22+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:08+00:00"
         },
         {
             "name": "flarum/json-api-server",
@@ -2608,20 +2609,20 @@
         },
         {
             "name": "flarum/lang-english",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/lang-english.git",
-                "reference": "919d0cfeb742ad430055ebf86e2b6cf4d4a792b9"
+                "reference": "5eb77080235ba50b944b7ef3aca3e9c1e71531a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/lang-english/zipball/919d0cfeb742ad430055ebf86e2b6cf4d4a792b9",
-                "reference": "919d0cfeb742ad430055ebf86e2b6cf4d4a792b9",
+                "url": "https://api.github.com/repos/flarum/lang-english/zipball/5eb77080235ba50b944b7ef3aca3e9c1e71531a0",
+                "reference": "5eb77080235ba50b944b7ef3aca3e9c1e71531a0",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2670,7 +2671,7 @@
                 "locale"
             ],
             "support": {
-                "source": "https://github.com/flarum/lang-english/tree/v2.1.1"
+                "source": "https://github.com/flarum/lang-english/tree/v2.1.2"
             },
             "funding": [
                 {
@@ -2682,30 +2683,30 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:23+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:10+00:00"
         },
         {
             "name": "flarum/likes",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/likes.git",
-                "reference": "81008d18e4e8d37d7bb9b63cbaacfea46a9e6f94"
+                "reference": "7307fc74062fb870519246b52c000234a1e8caf6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/likes/zipball/81008d18e4e8d37d7bb9b63cbaacfea46a9e6f94",
-                "reference": "81008d18e4e8d37d7bb9b63cbaacfea46a9e6f94",
+                "url": "https://api.github.com/repos/flarum/likes/zipball/7307fc74062fb870519246b52c000234a1e8caf6",
+                "reference": "7307fc74062fb870519246b52c000234a1e8caf6",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/approval": "*@dev",
                 "flarum/tags": "*@dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2767,29 +2768,29 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:25+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:11+00:00"
         },
         {
             "name": "flarum/lock",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/lock.git",
-                "reference": "22070265e5d9446c8a6495b4a208a9b3f5beb1cf"
+                "reference": "0429bcafb1d6a68bd3781488f9358d8648e91bbc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/lock/zipball/22070265e5d9446c8a6495b4a208a9b3f5beb1cf",
-                "reference": "22070265e5d9446c8a6495b4a208a9b3f5beb1cf",
+                "url": "https://api.github.com/repos/flarum/lock/zipball/0429bcafb1d6a68bd3781488f9358d8648e91bbc",
+                "reference": "0429bcafb1d6a68bd3781488f9358d8648e91bbc",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/audit": "*",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2852,25 +2853,25 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:26+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:12+00:00"
         },
         {
             "name": "flarum/markdown",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/markdown.git",
-                "reference": "7fa76d38194687510202578136e9fd681e00f4f6"
+                "reference": "a0d6c00343a1d09e8383d58eab143bb8a355d259"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/markdown/zipball/7fa76d38194687510202578136e9fd681e00f4f6",
-                "reference": "7fa76d38194687510202578136e9fd681e00f4f6",
+                "url": "https://api.github.com/repos/flarum/markdown/zipball/a0d6c00343a1d09e8383d58eab143bb8a355d259",
+                "reference": "a0d6c00343a1d09e8383d58eab143bb8a355d259",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2928,25 +2929,25 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:27+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:14+00:00"
         },
         {
             "name": "flarum/mentions",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/mentions.git",
-                "reference": "2e0094e0fb7818e92d99a6594274653618b8eeb9"
+                "reference": "5b870f57de1999d07b6e708d9e8a4aa2f0365887"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/mentions/zipball/2e0094e0fb7818e92d99a6594274653618b8eeb9",
-                "reference": "2e0094e0fb7818e92d99a6594274653618b8eeb9",
+                "url": "https://api.github.com/repos/flarum/mentions/zipball/5b870f57de1999d07b6e708d9e8a4aa2f0365887",
+                "reference": "5b870f57de1999d07b6e708d9e8a4aa2f0365887",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/approval": "*@dev",
@@ -2954,7 +2955,7 @@
                 "flarum/flags": "*@dev",
                 "flarum/markdown": "*@dev",
                 "flarum/tags": "*@dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3016,25 +3017,25 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:30+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:17+00:00"
         },
         {
             "name": "flarum/messages",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/messages.git",
-                "reference": "9ed38201d4ceb89f2c302dc966350500b9e5745b"
+                "reference": "760289e12df57567cbfa37942375c072ac42f39c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/messages/zipball/9ed38201d4ceb89f2c302dc966350500b9e5745b",
-                "reference": "9ed38201d4ceb89f2c302dc966350500b9e5745b",
+                "url": "https://api.github.com/repos/flarum/messages/zipball/760289e12df57567cbfa37942375c072ac42f39c",
+                "reference": "760289e12df57567cbfa37942375c072ac42f39c",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "conflict": {
                 "flarum/realtime": "<2.1"
@@ -3048,7 +3049,7 @@
                 "flarum/realtime": "*",
                 "flarum/statistics": "*",
                 "flarum/tags": "*",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3129,30 +3130,30 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:31+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:18+00:00"
         },
         {
             "name": "flarum/nicknames",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/nicknames.git",
-                "reference": "39714b8d4ddc06e48156ac45b46fed33bfe11425"
+                "reference": "68fbb29c1b0bc77b155ac5c4db34b64887fe6982"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/nicknames/zipball/39714b8d4ddc06e48156ac45b46fed33bfe11425",
-                "reference": "39714b8d4ddc06e48156ac45b46fed33bfe11425",
+                "url": "https://api.github.com/repos/flarum/nicknames/zipball/68fbb29c1b0bc77b155ac5c4db34b64887fe6982",
+                "reference": "68fbb29c1b0bc77b155ac5c4db34b64887fe6982",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/audit": "*",
                 "flarum/core": "2.x-dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3215,31 +3216,31 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:33+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:20+00:00"
         },
         {
             "name": "flarum/sticky",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/sticky.git",
-                "reference": "17e3fbbc54a9abddb0aee128378aa9a5bbd71b37"
+                "reference": "bffe0c4a13ee0b2ab16b01632fb18018fad689fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/sticky/zipball/17e3fbbc54a9abddb0aee128378aa9a5bbd71b37",
-                "reference": "17e3fbbc54a9abddb0aee128378aa9a5bbd71b37",
+                "url": "https://api.github.com/repos/flarum/sticky/zipball/bffe0c4a13ee0b2ab16b01632fb18018fad689fd",
+                "reference": "bffe0c4a13ee0b2ab16b01632fb18018fad689fd",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/audit": "*",
                 "flarum/mentions": "*@dev",
                 "flarum/tags": "*@dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3305,30 +3306,30 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:41+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:27+00:00"
         },
         {
             "name": "flarum/subscriptions",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/subscriptions.git",
-                "reference": "0cd8e6c9bb7cab6f0e70af1774f237affb998510"
+                "reference": "df8d8a4956041818d164807bd535f550390c516f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/subscriptions/zipball/0cd8e6c9bb7cab6f0e70af1774f237affb998510",
-                "reference": "0cd8e6c9bb7cab6f0e70af1774f237affb998510",
+                "url": "https://api.github.com/repos/flarum/subscriptions/zipball/df8d8a4956041818d164807bd535f550390c516f",
+                "reference": "df8d8a4956041818d164807bd535f550390c516f",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/approval": "@dev",
                 "flarum/markdown": "@dev",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3391,29 +3392,29 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:42+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:28+00:00"
         },
         {
             "name": "flarum/suspend",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/suspend.git",
-                "reference": "879af39213c660be21553bb51c0329d4513b254a"
+                "reference": "fafc023bc02db918fb7addf50d8e63c4e69a4b99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/suspend/zipball/879af39213c660be21553bb51c0329d4513b254a",
-                "reference": "879af39213c660be21553bb51c0329d4513b254a",
+                "url": "https://api.github.com/repos/flarum/suspend/zipball/fafc023bc02db918fb7addf50d8e63c4e69a4b99",
+                "reference": "fafc023bc02db918fb7addf50d8e63c4e69a4b99",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "require-dev": {
                 "flarum/audit": "*",
-                "flarum/testing": "^2.1.1"
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3476,25 +3477,25 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:44+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:30+00:00"
         },
         {
             "name": "flarum/tags",
-            "version": "v2.1.1",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/tags.git",
-                "reference": "0eb70dae0f2f8d4ca5653b3e31709653bd9e6927"
+                "reference": "fe16208a4e699f3f69b3fb6b5a8a05b464436252"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/tags/zipball/0eb70dae0f2f8d4ca5653b3e31709653bd9e6927",
-                "reference": "0eb70dae0f2f8d4ca5653b3e31709653bd9e6927",
+                "url": "https://api.github.com/repos/flarum/tags/zipball/fe16208a4e699f3f69b3fb6b5a8a05b464436252",
+                "reference": "fe16208a4e699f3f69b3fb6b5a8a05b464436252",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.1.1"
+                "flarum/core": "^2.1.2"
             },
             "conflict": {
                 "flarum/audit": "<2.1.0-beta.5"
@@ -3502,8 +3503,8 @@
             "require-dev": {
                 "flarum/audit": "*",
                 "flarum/core": "*@dev",
-                "flarum/suspend": "^2.1.1",
-                "flarum/testing": "^2.1.1"
+                "flarum/suspend": "^2.1.2",
+                "flarum/testing": "^2.1.2"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3568,8 +3569,8 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-12-28T08:13:28+00:00",
-            "published-time": "2026-12-28T10:44:44+00:00"
+            "time": "2026-12-30T10:33:55+00:00",
+            "published-time": "2026-12-30T13:24:32+00:00"
         },
         {
             "name": "fof/anti-spam",
@@ -4139,6 +4140,69 @@
             ],
             "time": "2026-12-21T07:33:32+00:00",
             "published-time": "2026-12-21T07:42:33+00:00"
+        },
+        {
+            "name": "graham-campbell/result-type",
+            "version": "v1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/GrahamCampbell/Result-Type.git",
+                "reference": "adccca3324eece92ca35463648c12b9e6293c05b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/GrahamCampbell/Result-Type/zipball/adccca3324eece92ca35463648c12b9e6293c05b",
+                "reference": "adccca3324eece92ca35463648c12b9e6293c05b",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0",
+                "phpoption/phpoption": "^1.10"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^8.5.52 || ^9.6.34 || ^10.5.63 || ^11.5.55 || ^12.5.14"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "GrahamCampbell\\ResultType\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                }
+            ],
+            "description": "An Implementation Of The Result Type",
+            "keywords": [
+                "Graham Campbell",
+                "GrahamCampbell",
+                "Result Type",
+                "Result-Type",
+                "result"
+            ],
+            "support": {
+                "issues": "https://github.com/GrahamCampbell/Result-Type/issues",
+                "source": "https://github.com/GrahamCampbell/Result-Type/tree/v1.2.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/graham-campbell/result-type",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-24T09:06:52+00:00",
+            "published-time": "2026-08-24T09:07:57+00:00"
         },
         {
             "name": "guzzlehttp/guzzle",
@@ -6487,16 +6551,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.12.2",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "debac104e997bfb9b4fa1d259ad0017fa71df393"
+                "reference": "eca8c9df55e6b826ae97fd7c6ed186279ac29548"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/debac104e997bfb9b4fa1d259ad0017fa71df393",
-                "reference": "debac104e997bfb9b4fa1d259ad0017fa71df393",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/eca8c9df55e6b826ae97fd7c6ed186279ac29548",
+                "reference": "eca8c9df55e6b826ae97fd7c6ed186279ac29548",
                 "shasum": ""
             },
             "require": {
@@ -6533,7 +6597,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.13-dev"
+                    "dev-main": "2.14-dev"
                 }
             },
             "autoload": {
@@ -6586,8 +6650,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-30T00:21:53+00:00",
-            "published-time": "2026-12-30T00:29:10+00:00"
+            "time": "2026-12-30T12:20:38+00:00",
+            "published-time": "2026-12-30T12:27:52+00:00"
         },
         {
             "name": "league/config",
@@ -8104,6 +8168,82 @@
             "published-time": "2026-11-26T08:20:50+00:00"
         },
         {
+            "name": "phpoption/phpoption",
+            "version": "1.10.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/schmittjoh/php-option.git",
+                "reference": "67b192b6a42ec03944b972d6e633ddec78ad2c6d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/schmittjoh/php-option/zipball/67b192b6a42ec03944b972d6e633ddec78ad2c6d",
+                "reference": "67b192b6a42ec03944b972d6e633ddec78ad2c6d",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0"
+            },
+            "require-dev": {
+                "bamarni/composer-bin-plugin": "^1.8.2",
+                "phpunit/phpunit": "^8.5.54 || ^9.6.36 || ^10.5.64 || ^11.5.56 || ^12.5.33"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                },
+                "branch-alias": {
+                    "dev-master": "1.9-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PhpOption\\": "src/PhpOption/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Johannes M. Schmitt",
+                    "email": "schmittjoh@gmail.com",
+                    "homepage": "https://github.com/schmittjoh"
+                },
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                }
+            ],
+            "description": "Option Type for PHP",
+            "keywords": [
+                "language",
+                "option",
+                "php",
+                "type"
+            ],
+            "support": {
+                "issues": "https://github.com/schmittjoh/php-option/issues",
+                "source": "https://github.com/schmittjoh/php-option/tree/1.10.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/phpoption/phpoption",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-24T00:54:40+00:00",
+            "published-time": "2026-08-24T01:09:05+00:00"
+        },
+        {
             "name": "psr/cache",
             "version": "3.0.0",
             "source": {
@@ -9207,16 +9347,16 @@
         },
         {
             "name": "symfony/clock",
-            "version": "v8.2.0",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/clock.git",
-                "reference": "7e6b34563da2870b8041066a12f21e2f69101458"
+                "reference": "edbe94a5a8e5002cb0e8f627c664ed438151c98a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/clock/zipball/7e6b34563da2870b8041066a12f21e2f69101458",
-                "reference": "7e6b34563da2870b8041066a12f21e2f69101458",
+                "url": "https://api.github.com/repos/symfony/clock/zipball/edbe94a5a8e5002cb0e8f627c664ed438151c98a",
+                "reference": "edbe94a5a8e5002cb0e8f627c664ed438151c98a",
                 "shasum": ""
             },
             "require": {
@@ -9260,7 +9400,7 @@
                 "time"
             ],
             "support": {
-                "source": "https://github.com/symfony/clock/tree/v8.2.0"
+                "source": "https://github.com/symfony/clock/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -9280,21 +9420,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T14:32:11+00:00",
-            "published-time": "2026-11-28T12:13:22+00:00"
+            "time": "2026-12-17T20:47:58+00:00",
+            "published-time": "2026-12-30T11:11:27+00:00"
         },
         {
             "name": "symfony/config",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/config.git",
-                "reference": "f922dd137fff06af4727d3eb21135d5cae712b4c"
+                "reference": "9868efdcd4a3701ecb974359066efdba6b48fb8a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/config/zipball/f922dd137fff06af4727d3eb21135d5cae712b4c",
-                "reference": "f922dd137fff06af4727d3eb21135d5cae712b4c",
+                "url": "https://api.github.com/repos/symfony/config/zipball/9868efdcd4a3701ecb974359066efdba6b48fb8a",
+                "reference": "9868efdcd4a3701ecb974359066efdba6b48fb8a",
                 "shasum": ""
             },
             "require": {
@@ -9340,7 +9480,7 @@
             "description": "Helps you find, load, combine, autofill and validate configuration values of any kind",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/config/tree/v7.4.27"
+                "source": "https://github.com/symfony/config/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -9360,21 +9500,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T10:36:03+00:00",
-            "published-time": "2026-12-16T08:30:08+00:00"
+            "time": "2026-12-29T09:30:45+00:00",
+            "published-time": "2026-12-30T10:58:46+00:00"
         },
         {
             "name": "symfony/console",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6"
+                "reference": "50e442af6d8fb558366a3486a89c866c70c6f32d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
-                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
+                "url": "https://api.github.com/repos/symfony/console/zipball/50e442af6d8fb558366a3486a89c866c70c6f32d",
+                "reference": "50e442af6d8fb558366a3486a89c866c70c6f32d",
                 "shasum": ""
             },
             "require": {
@@ -9439,7 +9579,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v7.4.27"
+                "source": "https://github.com/symfony/console/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -9459,21 +9599,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T12:39:00+00:00",
-            "published-time": "2026-12-16T08:29:45+00:00"
+            "time": "2026-12-29T11:06:42+00:00",
+            "published-time": "2026-12-30T10:59:18+00:00"
         },
         {
             "name": "symfony/css-selector",
-            "version": "v8.2.1",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/css-selector.git",
-                "reference": "8eac8b05530c233c73fd63e939dcab1e60a028fc"
+                "reference": "1e9328bee5948ed2b04ceda6cc405b11a575c8ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/css-selector/zipball/8eac8b05530c233c73fd63e939dcab1e60a028fc",
-                "reference": "8eac8b05530c233c73fd63e939dcab1e60a028fc",
+                "url": "https://api.github.com/repos/symfony/css-selector/zipball/1e9328bee5948ed2b04ceda6cc405b11a575c8ba",
+                "reference": "1e9328bee5948ed2b04ceda6cc405b11a575c8ba",
                 "shasum": ""
             },
             "require": {
@@ -9509,7 +9649,7 @@
             "description": "Converts CSS selectors to XPath expressions",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/css-selector/tree/v8.2.1"
+                "source": "https://github.com/symfony/css-selector/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -9529,8 +9669,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T11:03:41+00:00",
-            "published-time": "2026-12-10T12:17:37+00:00"
+            "time": "2026-12-29T16:15:04+00:00",
+            "published-time": "2026-12-30T11:10:58+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -9606,16 +9746,16 @@
         },
         {
             "name": "symfony/error-handler",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/error-handler.git",
-                "reference": "dd65a93638ad2f6f6fc722e01027eda23d1b94b8"
+                "reference": "4e5cfd4c43ef004b0438c12abeed9899f3df868b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/error-handler/zipball/dd65a93638ad2f6f6fc722e01027eda23d1b94b8",
-                "reference": "dd65a93638ad2f6f6fc722e01027eda23d1b94b8",
+                "url": "https://api.github.com/repos/symfony/error-handler/zipball/4e5cfd4c43ef004b0438c12abeed9899f3df868b",
+                "reference": "4e5cfd4c43ef004b0438c12abeed9899f3df868b",
                 "shasum": ""
             },
             "require": {
@@ -9663,7 +9803,7 @@
             "description": "Provides tools to manage errors and ease debugging PHP code",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/error-handler/tree/v8.2.2"
+                "source": "https://github.com/symfony/error-handler/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -9683,8 +9823,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-14T17:05:42+00:00",
-            "published-time": "2026-12-16T08:38:00+00:00"
+            "time": "2026-12-30T08:27:25+00:00",
+            "published-time": "2026-12-30T11:11:56+00:00"
         },
         {
             "name": "symfony/event-dispatcher",
@@ -9855,16 +9995,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "600ad97ef5c2c8eebc200f0e962b049b1a1df43a"
+                "reference": "e07f57c3bb3ac9251ac60ac18fbb6bc92c139411"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/600ad97ef5c2c8eebc200f0e962b049b1a1df43a",
-                "reference": "600ad97ef5c2c8eebc200f0e962b049b1a1df43a",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/e07f57c3bb3ac9251ac60ac18fbb6bc92c139411",
+                "reference": "e07f57c3bb3ac9251ac60ac18fbb6bc92c139411",
                 "shasum": ""
             },
             "require": {
@@ -9902,7 +10042,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v8.2.2"
+                "source": "https://github.com/symfony/filesystem/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -9922,21 +10062,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T14:03:18+00:00",
-            "published-time": "2026-12-16T08:39:34+00:00"
+            "time": "2026-12-29T09:13:00+00:00",
+            "published-time": "2026-12-30T11:12:28+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "56d63a0e663c8369e06d3a53db022426afc9246a"
+                "reference": "df0eafa2bb500673bbaf31f3ec1bc4a2f7c96752"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/56d63a0e663c8369e06d3a53db022426afc9246a",
-                "reference": "56d63a0e663c8369e06d3a53db022426afc9246a",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/df0eafa2bb500673bbaf31f3ec1bc4a2f7c96752",
+                "reference": "df0eafa2bb500673bbaf31f3ec1bc4a2f7c96752",
                 "shasum": ""
             },
             "require": {
@@ -9971,7 +10111,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v8.2.2"
+                "source": "https://github.com/symfony/finder/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -9991,21 +10131,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-14T11:32:11+00:00",
-            "published-time": "2026-12-16T08:38:22+00:00"
+            "time": "2026-12-29T17:44:58+00:00",
+            "published-time": "2026-12-30T11:13:14+00:00"
         },
         {
             "name": "symfony/http-client",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-client.git",
-                "reference": "40b38db8b7c00019b9eea10dfa1bb6633a591231"
+                "reference": "dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-client/zipball/40b38db8b7c00019b9eea10dfa1bb6633a591231",
-                "reference": "40b38db8b7c00019b9eea10dfa1bb6633a591231",
+                "url": "https://api.github.com/repos/symfony/http-client/zipball/dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2",
+                "reference": "dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2",
                 "shasum": ""
             },
             "require": {
@@ -10075,7 +10215,7 @@
                 "http"
             ],
             "support": {
-                "source": "https://github.com/symfony/http-client/tree/v7.4.27"
+                "source": "https://github.com/symfony/http-client/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -10095,8 +10235,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:05:10+00:00",
-            "published-time": "2026-12-16T08:30:00+00:00"
+            "time": "2026-12-29T22:44:23+00:00",
+            "published-time": "2026-12-30T10:56:58+00:00"
         },
         {
             "name": "symfony/http-client-contracts",
@@ -10183,16 +10323,16 @@
         },
         {
             "name": "symfony/http-foundation",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-foundation.git",
-                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702"
+                "reference": "f00072538d1f279a63c3ed6c5a52445c805f5fef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/fd087d43a4f723090e3675bb20bed43bd0e9c702",
-                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702",
+                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/f00072538d1f279a63c3ed6c5a52445c805f5fef",
+                "reference": "f00072538d1f279a63c3ed6c5a52445c805f5fef",
                 "shasum": ""
             },
             "require": {
@@ -10207,7 +10347,7 @@
             },
             "require-dev": {
                 "doctrine/dbal": "^3.6|^4",
-                "predis/predis": "^1.1|^2.0",
+                "predis/predis": "^1.1|^2.0|^3.0",
                 "symfony/cache": "^6.4.12|^7.1.5|^8.0",
                 "symfony/clock": "^6.4|^7.0|^8.0",
                 "symfony/dependency-injection": "^6.4|^7.0|^8.0",
@@ -10242,7 +10382,7 @@
             "description": "Defines an object-oriented layer for the HTTP specification",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-foundation/tree/v7.4.27"
+                "source": "https://github.com/symfony/http-foundation/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -10262,21 +10402,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:05:10+00:00",
-            "published-time": "2026-12-16T08:29:37+00:00"
+            "time": "2026-12-29T17:26:55+00:00",
+            "published-time": "2026-12-30T10:59:35+00:00"
         },
         {
             "name": "symfony/http-kernel",
-            "version": "v8.1.15",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-kernel.git",
-                "reference": "6fb79f02b108318714ef06c4f474e3a93784fc9a"
+                "reference": "3b9748a5cbd9ce2df078c93339f6093537a5f732"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/6fb79f02b108318714ef06c4f474e3a93784fc9a",
-                "reference": "6fb79f02b108318714ef06c4f474e3a93784fc9a",
+                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/3b9748a5cbd9ce2df078c93339f6093537a5f732",
+                "reference": "3b9748a5cbd9ce2df078c93339f6093537a5f732",
                 "shasum": ""
             },
             "require": {
@@ -10357,7 +10497,7 @@
             "description": "Provides a structured process for converting a Request into a Response",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-kernel/tree/v8.1.15"
+                "source": "https://github.com/symfony/http-kernel/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -10377,21 +10517,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T08:32:16+00:00",
-            "published-time": "2026-12-16T08:35:19+00:00"
+            "time": "2026-12-30T11:02:39+00:00",
+            "published-time": "2026-12-30T11:04:40+00:00"
         },
         {
             "name": "symfony/mailer",
-            "version": "v8.1.15",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mailer.git",
-                "reference": "ea806921effd40ebd06303d16c7a237567e61424"
+                "reference": "0ff94c6850b3bceb899bb3b2de09210dff857453"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mailer/zipball/ea806921effd40ebd06303d16c7a237567e61424",
-                "reference": "ea806921effd40ebd06303d16c7a237567e61424",
+                "url": "https://api.github.com/repos/symfony/mailer/zipball/0ff94c6850b3bceb899bb3b2de09210dff857453",
+                "reference": "0ff94c6850b3bceb899bb3b2de09210dff857453",
                 "shasum": ""
             },
             "require": {
@@ -10439,7 +10579,7 @@
             "description": "Helps sending emails",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/mailer/tree/v8.1.15"
+                "source": "https://github.com/symfony/mailer/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -10459,21 +10599,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T18:49:40+00:00",
-            "published-time": "2026-12-16T08:34:47+00:00"
+            "time": "2026-12-29T16:15:04+00:00",
+            "published-time": "2026-12-30T11:06:10+00:00"
         },
         {
             "name": "symfony/mailgun-mailer",
-            "version": "v7.4.26",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mailgun-mailer.git",
-                "reference": "4a93eb16891ccc84e16885c927a65636633474fc"
+                "reference": "4c2a1a3551ae53f59ab4cd11bfc03c33f4c7f9ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mailgun-mailer/zipball/4a93eb16891ccc84e16885c927a65636633474fc",
-                "reference": "4a93eb16891ccc84e16885c927a65636633474fc",
+                "url": "https://api.github.com/repos/symfony/mailgun-mailer/zipball/4c2a1a3551ae53f59ab4cd11bfc03c33f4c7f9ab",
+                "reference": "4c2a1a3551ae53f59ab4cd11bfc03c33f4c7f9ab",
                 "shasum": ""
             },
             "require": {
@@ -10513,7 +10653,7 @@
             "description": "Symfony Mailgun Mailer Bridge",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/mailgun-mailer/tree/v7.4.26"
+                "source": "https://github.com/symfony/mailgun-mailer/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -10533,21 +10673,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-05T15:13:25+00:00",
-            "published-time": "2026-12-10T12:09:22+00:00"
+            "time": "2026-12-27T19:15:12+00:00",
+            "published-time": "2026-12-30T10:56:49+00:00"
         },
         {
             "name": "symfony/messenger",
-            "version": "v8.1.15",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/messenger.git",
-                "reference": "d7f83780c24cc728357b1039efa647d322050f74"
+                "reference": "fe24a0d76031a95e1edd10b7544e8987f281d553"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/messenger/zipball/d7f83780c24cc728357b1039efa647d322050f74",
-                "reference": "d7f83780c24cc728357b1039efa647d322050f74",
+                "url": "https://api.github.com/repos/symfony/messenger/zipball/fe24a0d76031a95e1edd10b7544e8987f281d553",
+                "reference": "fe24a0d76031a95e1edd10b7544e8987f281d553",
                 "shasum": ""
             },
             "require": {
@@ -10561,6 +10701,7 @@
                 "symfony/dependency-injection": "<8.1",
                 "symfony/event-dispatcher-contracts": "<2.5",
                 "symfony/lock": "<7.4",
+                "symfony/rate-limiter": "<7.4.24|>=8.0,<8.1.12",
                 "symfony/serializer": "<7.4.4|>=8.0,<8.0.4"
             },
             "require-dev": {
@@ -10606,7 +10747,7 @@
             "description": "Helps applications send and receive messages to/from other applications or via message queues",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/messenger/tree/v8.1.15"
+                "source": "https://github.com/symfony/messenger/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -10626,21 +10767,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-14T11:26:16+00:00",
-            "published-time": "2026-12-16T08:34:17+00:00"
+            "time": "2026-12-30T08:27:23+00:00",
+            "published-time": "2026-12-30T11:05:28+00:00"
         },
         {
             "name": "symfony/mime",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mime.git",
-                "reference": "002f430e3b99a6295979f32ea5b9c735d77ebcb9"
+                "reference": "42b5c9f4b3b9467496cfbc7f9b37b7c0b1c3db1b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mime/zipball/002f430e3b99a6295979f32ea5b9c735d77ebcb9",
-                "reference": "002f430e3b99a6295979f32ea5b9c735d77ebcb9",
+                "url": "https://api.github.com/repos/symfony/mime/zipball/42b5c9f4b3b9467496cfbc7f9b37b7c0b1c3db1b",
+                "reference": "42b5c9f4b3b9467496cfbc7f9b37b7c0b1c3db1b",
                 "shasum": ""
             },
             "require": {
@@ -10696,7 +10837,7 @@
                 "mime-type"
             ],
             "support": {
-                "source": "https://github.com/symfony/mime/tree/v7.4.27"
+                "source": "https://github.com/symfony/mime/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -10716,8 +10857,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:05:10+00:00",
-            "published-time": "2026-12-16T08:30:26+00:00"
+            "time": "2026-12-28T18:10:38+00:00",
+            "published-time": "2026-12-30T10:59:10+00:00"
         },
         {
             "name": "symfony/polyfill-php86",
@@ -10886,16 +11027,16 @@
         },
         {
             "name": "symfony/postmark-mailer",
-            "version": "v7.4.24",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/postmark-mailer.git",
-                "reference": "f5d3a95f062bcdb9941a4a56df705bef479a1246"
+                "reference": "6427a30e1d98ed8bf6f413148e9fc60f39b9e38d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/postmark-mailer/zipball/f5d3a95f062bcdb9941a4a56df705bef479a1246",
-                "reference": "f5d3a95f062bcdb9941a4a56df705bef479a1246",
+                "url": "https://api.github.com/repos/symfony/postmark-mailer/zipball/6427a30e1d98ed8bf6f413148e9fc60f39b9e38d",
+                "reference": "6427a30e1d98ed8bf6f413148e9fc60f39b9e38d",
                 "shasum": ""
             },
             "require": {
@@ -10936,7 +11077,7 @@
             "description": "Symfony Postmark Mailer Bridge",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/postmark-mailer/tree/v7.4.24"
+                "source": "https://github.com/symfony/postmark-mailer/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -10956,21 +11097,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-10T08:15:43+00:00",
-            "published-time": "2026-11-25T09:25:49+00:00"
+            "time": "2026-12-28T12:50:48+00:00",
+            "published-time": "2026-12-30T11:00:06+00:00"
         },
         {
             "name": "symfony/process",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "c21d3df8c98c303cfe0dc215979fd79a5ebda99d"
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/c21d3df8c98c303cfe0dc215979fd79a5ebda99d",
-                "reference": "c21d3df8c98c303cfe0dc215979fd79a5ebda99d",
+                "url": "https://api.github.com/repos/symfony/process/zipball/3c4db0b39b5a401d2093e164e33983e550791201",
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201",
                 "shasum": ""
             },
             "require": {
@@ -11009,7 +11150,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v8.2.2"
+                "source": "https://github.com/symfony/process/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -11029,26 +11170,34 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T16:58:10+00:00",
-            "published-time": "2026-12-16T08:39:58+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:10:45+00:00"
         },
         {
             "name": "symfony/remote-event",
-            "version": "v7.4.25",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/remote-event.git",
-                "reference": "ae921c37474ea0082aae0248b27b9c80079a4b73"
+                "reference": "3d49f19fa240679276b3d7506ce28a7eccb9656d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/remote-event/zipball/ae921c37474ea0082aae0248b27b9c80079a4b73",
-                "reference": "ae921c37474ea0082aae0248b27b9c80079a4b73",
+                "url": "https://api.github.com/repos/symfony/remote-event/zipball/3d49f19fa240679276b3d7506ce28a7eccb9656d",
+                "reference": "3d49f19fa240679276b3d7506ce28a7eccb9656d",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.2",
                 "symfony/messenger": "^6.4|^7.0|^8.0"
+            },
+            "conflict": {
+                "symfony/serializer": "<7.3"
+            },
+            "require-dev": {
+                "symfony/property-access": "^6.4|^7.0|^8.0",
+                "symfony/property-info": "^6.4|^7.0|^8.0",
+                "symfony/serializer": "^7.3|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -11079,7 +11228,7 @@
                 "event"
             ],
             "support": {
-                "source": "https://github.com/symfony/remote-event/tree/v7.4.25"
+                "source": "https://github.com/symfony/remote-event/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -11099,8 +11248,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:22:21+00:00",
-            "published-time": "2026-11-27T14:42:30+00:00"
+            "time": "2026-12-28T23:00:00+00:00",
+            "published-time": "2026-12-30T10:59:35+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -11192,16 +11341,16 @@
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e"
+                "reference": "9c9f9a7787044e1d216a967ca55de6c623b3d899"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/d39baf11e1cac9723195f1392a80a6ca19faf82e",
-                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e",
+                "url": "https://api.github.com/repos/symfony/string/zipball/9c9f9a7787044e1d216a967ca55de6c623b3d899",
+                "reference": "9c9f9a7787044e1d216a967ca55de6c623b3d899",
                 "shasum": ""
             },
             "require": {
@@ -11259,7 +11408,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.27"
+                "source": "https://github.com/symfony/string/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -11279,21 +11428,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T14:11:19+00:00",
-            "published-time": "2026-12-16T08:30:16+00:00"
+            "time": "2026-12-30T09:44:06+00:00",
+            "published-time": "2026-12-30T10:58:58+00:00"
         },
         {
             "name": "symfony/translation",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation.git",
-                "reference": "eb1d8e1e09af0885141e09032d7b252ba617d0cc"
+                "reference": "86fb81406cd056018614650ce7dcdfd6abd0c0de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation/zipball/eb1d8e1e09af0885141e09032d7b252ba617d0cc",
-                "reference": "eb1d8e1e09af0885141e09032d7b252ba617d0cc",
+                "url": "https://api.github.com/repos/symfony/translation/zipball/86fb81406cd056018614650ce7dcdfd6abd0c0de",
+                "reference": "86fb81406cd056018614650ce7dcdfd6abd0c0de",
                 "shasum": ""
             },
             "require": {
@@ -11360,7 +11509,7 @@
             "description": "Provides tools to internationalize your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/translation/tree/v7.4.27"
+                "source": "https://github.com/symfony/translation/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -11380,8 +11529,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T10:30:49+00:00",
-            "published-time": "2026-12-16T08:30:49+00:00"
+            "time": "2026-12-30T08:53:39+00:00",
+            "published-time": "2026-12-30T10:59:03+00:00"
         },
         {
             "name": "symfony/translation-contracts",
@@ -11468,16 +11617,16 @@
         },
         {
             "name": "symfony/var-dumper",
-            "version": "v8.1.14",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "94a23778c3908e3f212c1e8d9738fbb7298769df"
+                "reference": "cfded5e7d96841bab9638c4a07cbc42691a2d0ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/94a23778c3908e3f212c1e8d9738fbb7298769df",
-                "reference": "94a23778c3908e3f212c1e8d9738fbb7298769df",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/cfded5e7d96841bab9638c4a07cbc42691a2d0ef",
+                "reference": "cfded5e7d96841bab9638c4a07cbc42691a2d0ef",
                 "shasum": ""
             },
             "require": {
@@ -11531,7 +11680,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v8.1.14"
+                "source": "https://github.com/symfony/var-dumper/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -11551,21 +11700,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-28T16:32:31+00:00",
-            "published-time": "2026-12-10T12:13:31+00:00"
+            "time": "2026-12-29T16:15:04+00:00",
+            "published-time": "2026-12-30T11:05:10+00:00"
         },
         {
             "name": "symfony/webhook",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/webhook.git",
-                "reference": "6ef6efb5c058186a4c7fff6153519ed1292b54cb"
+                "reference": "31101aa3675963e97fa348de3564c81a59b70ee6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/webhook/zipball/6ef6efb5c058186a4c7fff6153519ed1292b54cb",
-                "reference": "6ef6efb5c058186a4c7fff6153519ed1292b54cb",
+                "url": "https://api.github.com/repos/symfony/webhook/zipball/31101aa3675963e97fa348de3564c81a59b70ee6",
+                "reference": "31101aa3675963e97fa348de3564c81a59b70ee6",
                 "shasum": ""
             },
             "require": {
@@ -11608,7 +11757,7 @@
                 "webhook"
             ],
             "support": {
-                "source": "https://github.com/symfony/webhook/tree/v7.4.27"
+                "source": "https://github.com/symfony/webhook/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -11628,21 +11777,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T18:49:24+00:00",
-            "published-time": "2026-12-16T08:30:17+00:00"
+            "time": "2026-12-29T22:49:45+00:00",
+            "published-time": "2026-12-30T10:57:13+00:00"
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b"
+                "reference": "fa430197397517102e6b2d70bcddf4286767b71e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
-                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/fa430197397517102e6b2d70bcddf4286767b71e",
+                "reference": "fa430197397517102e6b2d70bcddf4286767b71e",
                 "shasum": ""
             },
             "require": {
@@ -11685,7 +11834,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.27"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -11705,8 +11854,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:48:08+00:00",
-            "published-time": "2026-12-16T08:31:21+00:00"
+            "time": "2026-12-29T08:10:43+00:00",
+            "published-time": "2026-12-30T10:57:40+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
@@ -11793,6 +11942,91 @@
                 "CC-BY-4.0"
             ],
             "description": "Locally packaged upstream Twemoji image assets"
+        },
+        {
+            "name": "vlucas/phpdotenv",
+            "version": "v5.8.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/phpdotenv/phpdotenv.git",
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/ba37876e98122ca15151247ce1187d20ee8bf4e0",
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0",
+                "shasum": ""
+            },
+            "require": {
+                "ext-pcre": "*",
+                "graham-campbell/result-type": "^1.2",
+                "php": "^7.2.5 || ^8.0",
+                "phpoption/phpoption": "^1.10",
+                "symfony/polyfill-ctype": "^1.26",
+                "symfony/polyfill-mbstring": "^1.26",
+                "symfony/polyfill-php80": "^1.26"
+            },
+            "require-dev": {
+                "bamarni/composer-bin-plugin": "^1.8.2",
+                "ext-filter": "*",
+                "phpunit/phpunit": "^8.5.34 || ^9.6.13 || ^10.4.2"
+            },
+            "suggest": {
+                "ext-filter": "Required to use the boolean validator."
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                },
+                "branch-alias": {
+                    "dev-master": "5.8-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Dotenv\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Graham Campbell",
+                    "email": "hello@gjcampbell.co.uk",
+                    "homepage": "https://github.com/GrahamCampbell"
+                },
+                {
+                    "name": "Vance Lucas",
+                    "email": "vance@vancelucas.com",
+                    "homepage": "https://github.com/vlucas"
+                }
+            ],
+            "description": "Loads environment variables from `.env` to `$_ENV` and `$_SERVER` automagically, and optionally to `getenv()`.",
+            "keywords": [
+                "dotenv",
+                "env",
+                "environment"
+            ],
+            "support": {
+                "issues": "https://github.com/phpdotenv/phpdotenv/issues",
+                "source": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/GrahamCampbell",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/vlucas/phpdotenv",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-11-23T00:53:11+00:00",
+            "published-time": "2026-11-23T00:53:39+00:00"
         },
         {
             "name": "voku/portable-ascii",
